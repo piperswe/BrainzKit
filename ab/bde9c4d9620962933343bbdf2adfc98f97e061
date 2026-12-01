@@ -1,0 +1,398 @@
+Tests/BrainzKitTests/Fixtures/cb-languages.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-6
+Tests/BrainzKitTests/Fixtures/cb-review.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-24
+Sources/MusicBrainzKit/Models.swift
+  s_941c646dbb2c57::t_a525f7572bab0a 1-1347,1350-1352,1354-1358,1361-1370,1373-1379
+  s_941c646dbb2c57::t_1ad3c98c7bc16b 1348-1349,1353,1359-1360,1371-1372
+Tests/BrainzKitTests/CoreTests.swift
+  s_941c646dbb2c57::t_56c73a228cdd94 1-82,84-157
+  s_941c646dbb2c57::t_f8ea4313d9fb82 83
+Tests/BrainzKitTests/Fixtures/lb-year.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-48
+Tests/BrainzKitTests/Support.swift
+  s_941c646dbb2c57::t_56c73a228cdd94 1-69
+Tests/BrainzKitTests/Fixtures/mb-genres.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-12
+Tests/BrainzKitTests/Fixtures/cb-user.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-8
+Tests/BrainzKitTests/Fixtures/mb-CDStubTrack.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-ISWCResult.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Sources/BrainzKit/Exports.swift
+  s_941c646dbb2c57::t_a6678278480fda 1-4
+Tests/BrainzKitTests/Fixtures/bb-BrowsedEditions.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-52
+Tests/BrainzKitTests/Fixtures/lb-listens.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-23
+Tests/BrainzKitTests/Fixtures/mb-Coordinates.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+.github/workflows/ci.yml
+  s_941c646dbb2c57::t_4cc4679d81474d 5,29-58
+  s_941c646dbb2c57::t_ce85b5f6a8daac 1-4,6-28
+Tests/BrainzKitTests/Fixtures/bb-Alias.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-6
+Tests/BrainzKitTests/Fixtures/lb-pins.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-22
+Tests/BrainzKitTests/Fixtures/lb-following.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-6
+Tests/BrainzKitTests/Fixtures/bb-AuthorDetail.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-17
+Tests/BrainzKitTests/Fixtures/lb-popularity.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-10
+Tests/BrainzKitTests/Fixtures/lb-similar.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-8
+Tests/BrainzKitTests/Fixtures/mb-Area.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/LiveSmokeTests.swift
+  s_941c646dbb2c57::t_93b23d551d4375 1-28
+Tests/BrainzKitTests/Fixtures/mb-Instrument.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-Relation.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/lb-fresh.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-16
+Sources/BookBrainzKit/BookBrainzClient.swift
+  s_941c646dbb2c57::t_5ee46ee9198e4c 1-487
+Tests/BrainzKitTests/Fixtures/cb-reviews.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-33
+Sources/BrainzKitCore/Transport.swift
+  s_941c646dbb2c57::t_a6678278480fda 1-180,186-302
+  s_941c646dbb2c57::t_efe644eba9a42a 181-185
+Tests/BrainzKitTests/Fixtures/lb-lookups.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-8
+Tests/BrainzKitTests/Fixtures/lb-top-recordings.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-15
+Scripts/generate_bookbrainz.py
+  s_941c646dbb2c57::t_690020c00afeaf 1-115
+Tests/BrainzKitTests/Fixtures/bb-Relationships.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-14
+Tests/BrainzKitTests/Fixtures/bb-PublisherDetail.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-15
+Tests/BrainzKitTests/Fixtures/mb-browse-ReleaseGroup.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Package.swift
+  s_941c646dbb2c57::t_a6678278480fda 1-27
+Tests/BrainzKitTests/Fixtures/bb-Identifiers.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+Tests/BrainzKitTests/Fixtures/cb-tokens.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Sources/MusicBrainzKit/MusicBrainzClient.swift
+  s_941c646dbb2c57::t_a9be864e9c8d11 1-14,27-181,183-186,188-219
+  s_941c646dbb2c57::t_f8ea4313d9fb82 15-26,182,187
+Tests/BrainzKitTests/Fixtures/lb-artists.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+Sources/MusicBrainzKit/Resources.swift
+  s_941c646dbb2c57::t_953e2c7c591270 1-98
+Tests/BrainzKitTests/Fixtures/lb-genre.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+Sources/ListenBrainzKit/Catalog.swift
+  s_941c646dbb2c57::t_31366557565156 1-117
+Tests/BrainzKitTests/Fixtures/mb-ISRCResult.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-Medium.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-ReleaseGroup.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/cb-revision.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+Tests/BrainzKitTests/Fixtures/mb-CoverArtArchive.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-user-rating.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/SubmissionTests.swift
+  s_941c646dbb2c57::t_f8ea4313d9fb82 1-80
+Tests/BrainzKitTests/Fixtures/mb-browse-Instrument.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/lb-radio-prompt.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-35
+Sources/ListenBrainzKit/ListenBrainz.swift
+  s_941c646dbb2c57::t_6f3395f5df7d10 1-140
+Tests/BrainzKitTests/Fixtures/cb-revisions.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+Tests/BrainzKitTests/Fixtures/mb-URLResource.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/bb-EditionDetail.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-39
+Tests/BrainzKitTests/Fixtures/bb-Aliases.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-search-Recording.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/lb-recommendations.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-12
+Tests/BrainzKitTests/Fixtures/mb-browse-Release.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-45
+Tests/BrainzKitTests/Fixtures/lb-feed.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-26
+Tests/BrainzKitTests/Fixtures/lb-statistics.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-86
+Tests/BrainzKitTests/Fixtures/mb-Event.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-search-Event.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-search-ReleaseGroup.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/lb-playlists.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-37
+Tests/BrainzKitTests/Fixtures/mb-search-Work.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-user-tags.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-7
+Tests/BrainzKitTests/Fixtures/mb-Artist.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-26
+Sources/BookBrainzKit/Models.swift
+  s_941c646dbb2c57::t_5ee46ee9198e4c 1-620
+Tests/BrainzKitTests/Fixtures/mb-browse-Label.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-Label.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/lb-feedback.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-25
+Tests/BrainzKitTests/Fixtures/lb-users.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-8
+Tests/BrainzKitTests/Fixtures/mb-LifeSpan.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/bb-SearchResultModel.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-19
+Tests/BrainzKitTests/Fixtures/lb-followers.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-6
+Tests/BrainzKitTests/Fixtures/mb-browse-Recording.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-Track.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-UserRating.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-Work.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/ModelTests.swift
+  s_941c646dbb2c57::t_f8ea4313d9fb82 1-59
+Scripts/update_coverage.py
+  s_941c646dbb2c57::t_14686768f083cd 1-32,57-59,61-72,74,76-87
+  s_941c646dbb2c57::t_78d8a34e59583b 40-43,46
+  s_941c646dbb2c57::t_05cc1a89ca84ca 33-39,44-45,47-56,60,73,75
+Tests/BrainzKitTests/Fixtures/mb-browse-Area.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/cb-applications.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+Sources/ListenBrainzKit/Core.swift
+  s_941c646dbb2c57::t_efe644eba9a42a 72
+  s_941c646dbb2c57::t_6f3395f5df7d10 1-71,73-114
+Tests/BrainzKitTests/Fixtures/lb-token.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Scripts/check_apple_platforms.sh
+  s_941c646dbb2c57::t_4cc4679d81474d 4-5,8-20
+  s_941c646dbb2c57::t_ce85b5f6a8daac 1-3,6-7
+Tests/BrainzKitTests/Fixtures/mb-search-Artist.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-32
+Tests/BrainzKitTests/Fixtures/mb-urls.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+Tests/BrainzKitTests/Fixtures/lb-services.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-6
+Documentation/EndpointCoverage.md
+  s_941c646dbb2c57::t_b3c6c969be4aeb 1-3,5-11,62-69,83-89,121-127,222-238
+  s_941c646dbb2c57::t_e0cebe688aa935 4,12-61,70-82,90-120,128-221
+Tests/BrainzKitTests/Fixtures/cb-users.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-13
+Sources/CritiqueBrainzKit/Models.swift
+  s_941c646dbb2c57::t_a525f7572bab0a 1-359
+Tests/BrainzKitTests/Fixtures/lb-radio-artist.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+Tests/BrainzKitTests/Fixtures/lb-exports.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-13
+Tests/BrainzKitTests/Fixtures/mb-Alias.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-CDStub.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-UserRatings.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/lb-playing.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-21
+Tests/BrainzKitTests/Fixtures/cb-batch.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-29
+Tests/BrainzKitTests/Fixtures/mb-Collection.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Sources/ListenBrainzKit/StatisticsAndSocial.swift
+  s_941c646dbb2c57::t_31366557565156 1-56
+Tests/BrainzKitTests/Fixtures/mb-UserTags.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/lb-similarity.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-6
+Tests/BrainzKitTests/Fixtures/lb-count.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-ReleaseEvent.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/lb-playlist.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-30
+Scripts/test_apple_simulator.sh
+  s_941c646dbb2c57::t_c3b687ec82d863 1-32
+Scripts/generate_models.py
+  s_941c646dbb2c57::t_f8ea4313d9fb82 50
+  s_941c646dbb2c57::t_f0fc6e199ac1a6 114,136-137,150-151
+  s_941c646dbb2c57::t_d5722d51b5b9cd 120-121,124,139-143,148-149,152
+  s_941c646dbb2c57::t_efe644eba9a42a 154-155
+  s_941c646dbb2c57::t_ba477bb66af63f 89,128
+  s_941c646dbb2c57::t_80944c1d34b090 1-49,51-88,90-113,115-119,122-123,125-127,129-135,138,144-147,153,156-188
+Tests/BrainzKitTests/Fixtures/lb-dump.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-4
+Tests/BrainzKitTests/Fixtures/lb-export.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-Rating.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/lb-radio-tags.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-7
+Tests/BrainzKitTests/Fixtures/bb-BrowsedWorks.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-28
+Tests/BrainzKitTests/Fixtures/mb-Recording.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/bb-BrowsedAuthors.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-30
+Tests/BrainzKitTests/Fixtures/mb-Release.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-39
+Tests/BrainzKitTests/Fixtures/mb-search-Instrument.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+README.md
+  s_941c646dbb2c57::t_14686768f083cd 163
+  s_941c646dbb2c57::t_ce85b5f6a8daac 1-162,164-171
+Tests/BrainzKitTests/Fixtures/mb-TextRepresentation.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-search-Area.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Sources/ListenBrainzKit/ExploreAndArt.swift
+  s_941c646dbb2c57::t_c52062c093fd48 1-162
+Tests/BrainzKitTests/Fixtures/mb-iswc.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-10
+Tests/BrainzKitTests/Fixtures/mb-search-Annotation.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-URLResults.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-browse-Artist.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-32
+Tests/BrainzKitTests/Fixtures/mb-browse-Series.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/lb-mapping.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-7
+Tests/BrainzKitTests/Fixtures/mb-isrc.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-10
+Tests/BrainzKitTests/Fixtures/mb-search-Release.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-45
+Tests/BrainzKitTests/Fixtures/mb-search-Tag.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Sources/CritiqueBrainzKit/CritiqueBrainzClient.swift
+  s_941c646dbb2c57::t_a9be864e9c8d11 1-91
+Tests/BrainzKitTests/Fixtures/bb-EditionGroupDetail.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/bb-SearchEntity.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-14
+Tests/BrainzKitTests/Fixtures/lb-color.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-28
+Tests/BrainzKitTests/Fixtures/lb-lookup.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-42
+Tests/BrainzKitTests/Fixtures/lb-import.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-4
+Tests/BrainzKitTests/Fixtures/lb-pin.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-19
+Tests/BrainzKitTests/Fixtures/lb-submission.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-4
+Tests/BrainzKitTests/Fixtures/lb-top-groups.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-36
+Tests/BrainzKitTests/Fixtures/lb-donors.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-13
+Tests/BrainzKitTests/Fixtures/lb-rec-feedback.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-browse-Genre.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-12
+Tests/BrainzKitTests/BinaryTests.swift
+  s_941c646dbb2c57::t_93b23d551d4375 1-55
+Documentation/Schemas/RequestContracts.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-1934
+Tests/BrainzKitTests/Fixtures/mb-Place.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-Genre.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-6
+Tests/BrainzKitTests/Fixtures/mb-browse-Place.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Documentation/Schemas/BookBrainz.json
+  s_941c646dbb2c57::t_9d94c10e9b84d7 1-2282
+Tests/BrainzKitTests/Fixtures/mb-browse-Collection.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/bb-BrowsedEditionGroups.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-24
+Tests/BrainzKitTests/Fixtures/lb-metadata.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-36
+Tests/BrainzKitTests/Fixtures/mb-LabelInfo.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+.gitignore
+  s_941c646dbb2c57::t_4cc4679d81474d 6
+  s_941c646dbb2c57::t_a6678278480fda 1-5
+Tests/BrainzKitTests/Fixtures/bb-BrowsedSeries.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-25
+Tests/BrainzKitTests/Fixtures/bb-WorkDetail.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-15
+Tests/BrainzKitTests/Fixtures/mb-browse-Work.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Sources/ListenBrainzKit/Models.swift
+  s_941c646dbb2c57::t_a525f7572bab0a 1-221,224-225,227-228,230-235,237-246,248-802,804-807,811-816,818-821,824-831,833-836,839-962,969-975,981-989,995-997,1011-1072,1075-1076,1078-1081,1083-1140,1147,1149-1152,1158-1164,1170-1296,1298-1303,1305,1307-1315,1317-1327,1329-1337,1339,1341-1352,1354-1385,1397-1398,1465-1531,1544,1551-1552,1575-1576,1583-1584,1596-1597,1608-1609,1616-1617,1795-1821,1824-1827,1829-1834,1836-1842,1844-1845,1847-1933
+  s_941c646dbb2c57::t_beb6401f60d1f6 1822-1823,1828,1835,1843,1846
+  s_941c646dbb2c57::t_bc9dd6591dd2a5 222-223,226,229,236,247,1141-1146,1148,1153-1157,1165-1169
+  s_941c646dbb2c57::t_cdafbb3aac6fc1 963-968,976-980,990-994,998-1010,1073-1074,1077,1082,1386-1396,1399-1464,1532-1543,1545-1550,1553-1574,1577-1582,1585-1595,1598-1607,1610-1615,1618-1660,1665-1667,1670-1672,1679-1690,1695-1697,1700-1702,1708-1721,1726-1728,1731-1733,1755-1794
+  s_941c646dbb2c57::t_b3c6c969be4aeb 803,808-810,817,822-823,832,837-838,1297,1304,1306,1316,1328,1338,1340,1353,1661-1664,1668-1669,1673-1678,1691-1694,1698-1699,1703-1707,1722-1725,1729-1730,1734-1754
+Tests/BrainzKitTests/Fixtures/mb-ArtistCredit.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-Tag.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/cb-vote.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-6
+Tests/BrainzKitTests/Fixtures/mb-search-Series.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-search-CDStub.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/bb-BrowsedPublishers.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-28
+Sources/BrainzKitCore/Types.swift
+  s_941c646dbb2c57::t_ba477bb66af63f 91-102
+  s_941c646dbb2c57::t_a6678278480fda 1-90,103-158,160-220
+  s_941c646dbb2c57::t_efe644eba9a42a 159
+Tests/BrainzKitTests/Fixtures/mb-Series.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-WorkAttribute.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/lb-flairs.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/lb-playlist-status.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+Tests/BrainzKitTests/Fixtures/mb-Annotation.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/lb-status.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-12
+Tests/BrainzKitTests/Fixtures/bb-SeriesDetail.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-12
+Tests/BrainzKitTests/Fixtures/mb-browse-Event.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-Disc.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-5
+Tests/BrainzKitTests/Fixtures/mb-search-Label.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/Fixtures/mb-search-Place.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-11
+Tests/BrainzKitTests/RequestContractTests.swift
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-225
+Tests/BrainzKitTests/Fixtures/lb-external-playlists.json
+  s_941c646dbb2c57::t_2ef53ab88cb2d6 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "abbde9c4d9620962933343bbdf2adfc98f97e061",
+  "prompts": {},
+  "sessions": {
+    "s_941c646dbb2c57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23346-693d-7c82-841a-dbd135cbf1f7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Piper McCorkle <contact@piperswe.me>"
+    }
+  }
+}
