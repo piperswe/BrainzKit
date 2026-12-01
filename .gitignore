@@ -4,3 +4,4 @@
 *.xcodeproj/
 DerivedData/
 __pycache__/
+.vscode/
