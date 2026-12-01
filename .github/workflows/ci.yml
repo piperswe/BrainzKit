@@ -28,7 +28,8 @@ jobs:
           git diff --exit-code
   apple:
     name: ${{ matrix.platform }}
-    runs-on: macos-15
+    # The macOS 15 image's default Xcode 16.4 can lose simulator destinations.
+    runs-on: macos-26
     timeout-minutes: 40
     strategy:
       fail-fast: false
@@ -56,3 +57,8 @@ jobs:
         run: bash Scripts/check_apple_platforms.sh "$APPLE_SDK" "$SWIFT_TRIPLE"
       - name: Test on simulator
         run: bash Scripts/test_apple_simulator.sh "$APPLE_PLATFORM"
+      - name: Show simulator inventory on failure
+        if: failure()
+        run: |
+          xcrun simctl list runtimes
+          xcrun simctl list devices
