@@ -1,0 +1,13 @@
+[
+  {
+    "donation": 12.5,
+    "currency": "USD",
+    "donated_at": "2026-12-01T12:00:00+00:00",
+    "musicbrainz_id": "listener",
+    "show_flair": true,
+    "is_listenbrainz_user": true,
+    "flair": {
+      "emoji": "star"
+    }
+  }
+]

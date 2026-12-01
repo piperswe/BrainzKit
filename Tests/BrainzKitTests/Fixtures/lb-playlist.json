@@ -1,0 +1,30 @@
+{
+  "playlist": {
+    "identifier": "https://listenbrainz.org/playlist/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "title": "Offline Playlist",
+    "creator": "listener",
+    "date": "2026-01-01T00:00:00+00:00",
+    "track": [
+      {
+        "identifier": [
+          "https://musicbrainz.org/recording/5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+        ],
+        "title": "Example Track",
+        "creator": "Example Artist",
+        "duration": 180000,
+        "extension": {
+          "https://musicbrainz.org/doc/jspf#track": {
+            "artist_mbids": [
+              "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+            ]
+          }
+        }
+      }
+    ],
+    "extension": {
+      "https://musicbrainz.org/doc/jspf#playlist": {
+        "public": true
+      }
+    }
+  }
+}

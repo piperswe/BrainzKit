@@ -1,0 +1,86 @@
+{
+  "payload": {
+    "artists": [
+      {
+        "artist_mbid": null,
+        "artist_name": "Example",
+        "listen_count": 5
+      }
+    ],
+    "releases": [
+      {
+        "release_mbid": "",
+        "release_name": "Album",
+        "listen_count": 5
+      }
+    ],
+    "release_groups": [
+      {
+        "release_group_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+        "release_group_name": "Album",
+        "listen_count": 5
+      }
+    ],
+    "recordings": [
+      {
+        "recording_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+        "track_name": "Track",
+        "listen_count": 5
+      }
+    ],
+    "listening_activity": [
+      {
+        "from_ts": 1,
+        "to_ts": 2,
+        "listen_count": 5
+      }
+    ],
+    "artist_activity": [
+      {
+        "name": "Example",
+        "albums": [
+          {
+            "name": "Album",
+            "listen_count": 5
+          }
+        ]
+      }
+    ],
+    "era_activity": [
+      {
+        "year": 1991,
+        "listen_count": 5
+      }
+    ],
+    "artist_evolution_activity": [
+      {
+        "time_unit": "Monday",
+        "artist_name": "Example",
+        "listen_count": 5
+      }
+    ],
+    "daily_activity": {
+      "Monday": [
+        {
+          "hour": 0,
+          "listen_count": 5
+        }
+      ]
+    },
+    "artist_map": [
+      {
+        "country": "USA",
+        "artist_count": 2
+      }
+    ],
+    "listeners": [
+      {
+        "user_name": "listener",
+        "listen_count": 5
+      }
+    ],
+    "range": "all_time",
+    "count": 1,
+    "last_updated": 1700000000
+  }
+}

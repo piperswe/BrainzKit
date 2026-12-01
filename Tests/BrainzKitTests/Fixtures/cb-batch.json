@@ -1,0 +1,29 @@
+{
+  "reviews": {
+    "5b11f4ce-a62d-471e-81fc-a69a8278c7da": {
+      "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "entity_id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "entity_type": "release_group",
+      "text": "A synthetic review used for offline tests.",
+      "rating": 4,
+      "created": "Tue, 10 Aug 2010 00:00:00 GMT",
+      "user": {
+        "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+        "display_name": "Reader",
+        "created": "Tue, 10 Aug 2010 00:00:00 GMT",
+        "karma": 2
+      },
+      "license": {
+        "id": "CC0",
+        "full_name": "Public Domain"
+      },
+      "votes": {
+        "positive": 2,
+        "negative": 0
+      }
+    }
+  },
+  "review_id_mapping": {
+    "5b11f4ce-a62d-471e-81fc-a69a8278c7da": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+  }
+}

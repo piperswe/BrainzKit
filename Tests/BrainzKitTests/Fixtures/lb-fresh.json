@@ -1,0 +1,16 @@
+{
+  "payload": {
+    "releases": [
+      {
+        "artist_credit_name": "Example",
+        "artist_mbids": [
+          "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+        ],
+        "release_date": "2026-12-01",
+        "release_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+        "release_name": "Album"
+      }
+    ],
+    "total_count": 1
+  }
+}

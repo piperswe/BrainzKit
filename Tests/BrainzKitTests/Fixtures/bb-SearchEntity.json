@@ -1,0 +1,14 @@
+{
+  "bbid": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1",
+  "entityType": "author",
+  "defaultAlias": {
+    "name": "Robert A. Heinlein",
+    "sortName": "Heinlein, Robert A.",
+    "language": "eng",
+    "primary": true
+  },
+  "authors": [
+    "J.K. Rowling",
+    "Mary GrandPré"
+  ]
+}

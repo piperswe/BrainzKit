@@ -1,0 +1,14 @@
+{
+  "bbid": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1",
+  "relationships": [
+    {
+      "direction": "forward",
+      "id": 804,
+      "linkPhrase": "wrote",
+      "relationshipTypeId": 8,
+      "relationshipTypeName": "Author",
+      "targetBbid": "4682cf09-66fb-4542-b457-b889117e0279",
+      "targetEntityType": "work"
+    }
+  ]
+}

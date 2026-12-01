@@ -1,0 +1,23 @@
+{
+  "payload": {
+    "listens": [
+      {
+        "listened_at": 1700000000,
+        "recording_msid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+        "track_metadata": {
+          "artist_name": "Example Artist",
+          "track_name": "Example Track",
+          "release_name": "Example Album",
+          "additional_info": {
+            "recording_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+            "duration_ms": 180000,
+            "custom_boolean": true
+          }
+        }
+      }
+    ],
+    "count": 1,
+    "user_id": "listener",
+    "latest_listen_ts": 1700000000
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "artist-count": 1,
+  "artist-offset": 0,
+  "artists": [
+    {
+      "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "name": "Example",
+      "title": "Example",
+      "sort-name": "Example, The",
+      "life-span": {
+        "begin": "1991-09",
+        "end": null,
+        "ended": false
+      },
+      "aliases": [
+        {
+          "name": "例",
+          "sort-name": "例",
+          "locale": "ja",
+          "primary": true
+        }
+      ],
+      "genres": [
+        {
+          "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+          "name": "rock",
+          "count": 4
+        }
+      ]
+    }
+  ]
+}

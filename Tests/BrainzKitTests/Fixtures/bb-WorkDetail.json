@@ -1,0 +1,15 @@
+{
+  "bbid": "ba446064-90a5-447b-abe5-139be547da2e",
+  "defaultAlias": {
+    "name": "John Doe",
+    "sortName": "Doe, John",
+    "language": "eng",
+    "primary": true
+  },
+  "disambiguation": "First work in the series",
+  "entityType": "Work",
+  "languages": [
+    "eng"
+  ],
+  "workType": "Novel"
+}

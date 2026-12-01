@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "releases": [
+      {
+        "artist_name": "Example",
+        "color": [
+          1,
+          2,
+          3
+        ],
+        "dist": 0.1,
+        "release_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+        "recordings": [
+          {
+            "artist_name": "Example Artist",
+            "track_name": "Example Track",
+            "release_name": "Example Album",
+            "additional_info": {
+              "recording_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+              "duration_ms": 180000,
+              "custom_boolean": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

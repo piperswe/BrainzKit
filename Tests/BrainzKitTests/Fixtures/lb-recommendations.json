@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "mbids": [
+      {
+        "recording_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+        "score": 0.9
+      }
+    ],
+    "count": 1,
+    "user_name": "listener"
+  }
+}

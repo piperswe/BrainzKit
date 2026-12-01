@@ -1,0 +1,30 @@
+{
+  "bbid": "f94d74ce-c748-4130-8d59-38b290af8af3",
+  "authors": [
+    {
+      "entity": {
+        "bbid": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1",
+        "beginArea": "United States",
+        "beginDate": "1907-07-07",
+        "defaultAlias": {
+          "name": "John Doe",
+          "sortName": "Doe, John",
+          "language": "eng",
+          "primary": true
+        },
+        "disambiguation": "Robert A. Heinlein",
+        "endArea": "United States",
+        "endDate": "1988-05-08",
+        "ended": true,
+        "gender": "Male",
+        "type": "Person"
+      },
+      "relationships": [
+        {
+          "relationshipTypeID": 8,
+          "relationshipType": "Author"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "export_id": 3,
+  "type": "export_all_user_data",
+  "available_until": "2027-01-01T12:00:00+00:00",
+  "created": "2026-12-01T12:00:00.123456+00:00",
+  "status": "completed",
+  "progress": "Ready",
+  "filename": "archive.zip",
+  "start_time": null,
+  "end_time": null
+}

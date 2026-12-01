@@ -1,0 +1,25 @@
+{
+  "feedback": [
+    {
+      "created": 1700000000,
+      "recording_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "recording_msid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "score": 1,
+      "user_name": "listener",
+      "track_metadata": {
+        "artist_name": "Example Artist",
+        "track_name": "Example Track",
+        "release_name": "Example Album",
+        "additional_info": {
+          "recording_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+          "duration_ms": 180000,
+          "custom_boolean": true
+        }
+      }
+    }
+  ],
+  "user_name": "listener",
+  "count": 1,
+  "total_count": 1,
+  "offset": 0
+}

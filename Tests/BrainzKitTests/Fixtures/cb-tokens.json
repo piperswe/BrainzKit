@@ -1,0 +1,11 @@
+{
+  "tokens": [
+    {
+      "scopes": "user",
+      "client": {
+        "client_id": "test"
+      },
+      "refresh_token": "synthetic-refresh"
+    }
+  ]
+}

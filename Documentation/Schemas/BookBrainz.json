@@ -1,0 +1,2282 @@
+{
+  "basePath": "/{version}",
+  "info": {
+    "contact": {
+      "email": "bookbrainz@metabrainz.org",
+      "name": "BookBrainz",
+      "url": "https://bookbrainz.org/"
+    },
+    "description": "OpenAPI 3 documentation for the BookBrainz REST API.<br/>\n\t\t\tBreaking changes to the API will be announced <a href=\"https://blog.metabrainz.org/category/bookbrainz/\" target=\"_blank\">on our blog</a>.",
+    "title": "BookBrainz API Documentation",
+    "version": "0.2.0"
+  },
+  "openapi": "3.0.3",
+  "servers": [
+    {
+      "url": "/{version}",
+      "variables": {
+        "version": {
+          "default": "1",
+          "enum": [
+            "1",
+            "1"
+          ]
+        }
+      }
+    }
+  ],
+  "paths": {
+    "/author/{bbid}": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Lookup Author by BBID",
+        "description": "Returns the basic details of an Author",
+        "operationId": "getAuthorByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Author",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Basic information of an Author entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthorDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Author not found"
+          }
+        }
+      }
+    },
+    "/author/{bbid}/aliases": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of aliases of an Author by BBID",
+        "description": "Returns the list of aliases of an Author",
+        "operationId": "getAliasesOfAuthorByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Author",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of aliases with BBID of an Author entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Aliases"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Author not found"
+          }
+        }
+      }
+    },
+    "/author/{bbid}/identifiers": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of identifiers of an Author by BBID",
+        "description": "Returns the list of identifiers of an Author",
+        "operationId": "getIdentifiersOfAuthorByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Author",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of identifiers with BBID of an Author entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Identifiers"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Author not found"
+          }
+        }
+      }
+    },
+    "/author/{bbid}/relationships": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of relationships of an Author by BBID",
+        "description": "Returns the list of relationships of an Author",
+        "operationId": "getRelationshipsOfAuthorByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Author",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of relationships with BBID of an Author entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relationships"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Author not found"
+          }
+        }
+      }
+    },
+    "/author": {
+      "get": {
+        "tags": [
+          "Browse Requests"
+        ],
+        "summary": "Gets a list of Authors related to another Entity",
+        "description": "BBID of an Author or an Edition or an EditionGroup or a Publisher or a Series or a Work is passed as query parameter and it's Authors are fetched",
+        "operationId": "getRelatedAuthorByBbid",
+        "parameters": [
+          {
+            "name": "author",
+            "in": "query",
+            "description": "BBID of the corresponding Author",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "work",
+            "in": "query",
+            "description": "BBID of the corresponding Work",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "edition",
+            "in": "query",
+            "description": "BBID of the corresponding Edition",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "edition-group",
+            "in": "query",
+            "description": "BBID of the corresponding Edition Group",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "series",
+            "in": "query",
+            "description": "BBID of the corresponding Series",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "publisher",
+            "in": "query",
+            "description": "BBID of the corresponding Publisher",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "description": "filter by Author type",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "person",
+                "group"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of Authors related to another Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BrowsedAuthors"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID passed in the query params OR Multiple browsed entities passed in parameters"
+          },
+          "404": {
+            "description": "author/series/work/edition/edition-group/publisher (other entity) not found"
+          }
+        }
+      }
+    },
+    "/edition-group/{bbid}": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Lookup Edition Group by bbid",
+        "description": "Returns the basic details of an Edition Group",
+        "operationId": "getEditionGroupByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Edition Group",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Basic information of an Edition Group entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EditionGroupDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Edition Group not found"
+          }
+        }
+      }
+    },
+    "/edition-group/{bbid}/aliases": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of aliases of the Edition Group by BBID",
+        "description": "Returns the list of aliases of the Edition Group",
+        "operationId": "getAliasesOfEditionGroupByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Edition Group",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of aliases with BBID of the Edition Group entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Aliases"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Edition Group not found"
+          }
+        }
+      }
+    },
+    "/edition-group/{bbid}/identifiers": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of identifiers of an Edition Group by BBID",
+        "description": "Returns the list of identifiers of an Edition Group",
+        "operationId": "getIdentifiersOfEditionGroupByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Edition Group",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of identifiers with BBID of an Edition Group entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Identifiers"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Edition Group not found"
+          }
+        }
+      }
+    },
+    "/edition-group/{bbid}/relationships": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of relationships of an Edition Group by BBID",
+        "description": "Returns the list of relationships of an Edition Group",
+        "operationId": "getRelationshipsOfEditionGroupByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Edition Group",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of relationships with BBID of an Edition Group entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relationships"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Edition Group not found"
+          }
+        }
+      }
+    },
+    "/edition-group": {
+      "get": {
+        "tags": [
+          "Browse Requests"
+        ],
+        "summary": "Gets a list of Edition Groups which are related to another Entity",
+        "description": "BBID of an Edition or a Series is passed as a query parameter, and its related EditionGroups are fetched",
+        "operationId": "getRelatedEditionGroupByBbid",
+        "parameters": [
+          {
+            "name": "edition",
+            "in": "query",
+            "description": "BBID of the Edition",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "series",
+            "in": "query",
+            "description": "BBID of the corresponding Series",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "description": "filter by Edition Group type",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "book",
+                "leaflet",
+                "newspaper",
+                "magazine",
+                "journal"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of EditionGroups related to another Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BrowsedEditionGroups"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID passed in the query params OR Multiple browsed entities passed in parameters"
+          },
+          "404": {
+            "description": "Edition/Series (other entity) not found"
+          }
+        }
+      }
+    },
+    "/edition/{bbid}": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Lookup Edition by BBID",
+        "description": "Returns the basic details of an Edition",
+        "operationId": "getEditionByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Edition",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Basic information of an Edition entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EditionDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Edition not found"
+          }
+        }
+      }
+    },
+    "/edition/{bbid}/aliases": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of aliases of the Edition by BBID",
+        "description": "Returns the list of aliases of the Edition",
+        "operationId": "getAliasesOfEditionByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Edition",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of aliases with BBID of the Edition entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Aliases"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Edition not found"
+          }
+        }
+      }
+    },
+    "/edition/{bbid}/identifiers": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of identifiers of an Edition by BBID",
+        "description": "Returns the list of identifiers of an Edition",
+        "operationId": "getIdentifiersOfEditionByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Edition",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of identifiers with BBID of an Edition entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Identifiers"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Edition not found"
+          }
+        }
+      }
+    },
+    "/edition/{bbid}/relationships": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of relationships of an Edition by BBID",
+        "description": "Returns the list of relationships of an Edition",
+        "operationId": "getRelationshipsOfEditionByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Edition",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of relationships with BBID of an Edition entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relationships"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Edition not found"
+          }
+        }
+      }
+    },
+    "/edition": {
+      "get": {
+        "tags": [
+          "Browse Requests"
+        ],
+        "summary": "Gets a list of Editions related to another Entity",
+        "description": "BBID of an Author or an Edition or an EditionGroup or a Publisher or a Series or a Work is passed as query parameter and its related Editions are fetched",
+        "operationId": "getRelatedEditionByBbid",
+        "parameters": [
+          {
+            "name": "author",
+            "in": "query",
+            "description": "BBID of the corresponding Author",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "edition",
+            "in": "query",
+            "description": "BBID of the corresponding Edition",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "edition-group",
+            "in": "query",
+            "description": "BBID of the corresponding Edition Group",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "publisher",
+            "in": "query",
+            "description": "BBID of the corresponding Publisher",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "series",
+            "in": "query",
+            "description": "BBID of the corresponding Series",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "work",
+            "in": "query",
+            "description": "BBID of the corresponding Work",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "filter by Edition format",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "paperback",
+                "hardcover",
+                "ebook",
+                "library binding",
+                "audiobook"
+              ]
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "description": "filter by Edition language (ISO 639-3 three letter code)",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of Editions related to another Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BrowsedEditions"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID passed in the query params OR Multiple browsed entities passed in parameters"
+          },
+          "404": {
+            "description": "author/edition/edition-group/publisher/series/work (other entity) not found"
+          }
+        }
+      }
+    },
+    "/publisher/{bbid}": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Lookup Publisher by BBID",
+        "description": "Returns the basic details of the Publisher",
+        "operationId": "getPublisherByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Publisher",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Basic information of the Publisher entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Publisher not found"
+          }
+        }
+      }
+    },
+    "/publisher/{bbid}/aliases": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of aliases of the Publisher by BBID",
+        "description": "Returns the list of aliases of the Publisher",
+        "operationId": "getAliasesOfPublisherByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Publisher",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of aliases with BBID of the Publisher",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Aliases"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Publisher not found"
+          }
+        }
+      }
+    },
+    "/publisher/{bbid}/identifiers": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of identifiers of the Publisher by BBID",
+        "description": "Returns the list of identifiers of the Publisher",
+        "operationId": "getIdentifiersOfPublisherByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Publisher",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of identifiers with BBID of the Publisher entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Identifiers"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Publisher not found"
+          }
+        }
+      }
+    },
+    "/publisher/{bbid}/relationships": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of relationships of the Publisher by BBID",
+        "description": "Returns the list of relationships of the Publisher",
+        "operationId": "getRelationshipsOfPublisherByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Publisher",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of relationships with BBID of the Publisher entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relationships"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Publisher not found"
+          }
+        }
+      }
+    },
+    "/publisher": {
+      "get": {
+        "tags": [
+          "Browse Requests"
+        ],
+        "summary": "Gets a list of Publishers which are related to another Entity",
+        "description": "BBID of an Author or an Edition or an EditionGroup or a Publisher or a Series is passed as a query parameter, and its related Publishers are fetched",
+        "operationId": "getRelatedPublisherByBbid",
+        "parameters": [
+          {
+            "name": "author",
+            "in": "query",
+            "description": "BBID of the corresponding Author",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "edition",
+            "in": "query",
+            "description": "BBID of the corresponding Edition",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "publisher",
+            "in": "query",
+            "description": "BBID of the corresponding Publisher",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "series",
+            "in": "query",
+            "description": "BBID of the corresponding Series",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "work",
+            "in": "query",
+            "description": "BBID of the corresponding Work",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "description": "filter by Publisher type",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "publisher",
+                "distributor",
+                "imprint"
+              ]
+            }
+          },
+          {
+            "name": "area",
+            "in": "query",
+            "description": "filter by Publisher area",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of Publisher related to another Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BrowsedPublishers"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID passed in the query params OR Multiple browsed entities passed in parameters"
+          },
+          "404": {
+            "description": "Author/Edition/Series/Work/Publisher (other entity) not found"
+          }
+        }
+      }
+    },
+    "/search": {
+      "get": {
+        "tags": [
+          "Search Requests"
+        ],
+        "summary": "Get a list of entities according to search query and params",
+        "description": "query parameter is used to match in the default alias and other parameters are optional",
+        "operationId": "getSearchResult",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "description": "Search query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "description": "Entity type to search for. Defaults to all entities except Editors.",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "All entities",
+              "enum": [
+                "author",
+                "edition",
+                "edition-group",
+                "editor",
+                "publisher",
+                "series",
+                "work"
+              ]
+            }
+          },
+          {
+            "name": "size",
+            "in": "query",
+            "description": "maximum number of entities in response",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "default": 20
+            }
+          },
+          {
+            "name": "from",
+            "in": "query",
+            "description": "offset for search result",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of entities matching the search query",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SearchResultModel"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          }
+        }
+      }
+    },
+    "/series/{bbid}": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Lookup Series by BBID",
+        "description": "Returns the basic details of an Series",
+        "operationId": "getSeriesByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Series",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Basic information of an Series entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SeriesDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Series not found"
+          }
+        }
+      }
+    },
+    "/series/{bbid}/aliases": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of aliases of an Series by BBID",
+        "description": "Returns the list of aliases of an Series",
+        "operationId": "getAliasesOfSeriesByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Series",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of aliases with BBID of an Series entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Aliases"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Series not found"
+          }
+        }
+      }
+    },
+    "/series/{bbid}/identifiers": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of identifiers of an Series by BBID",
+        "description": "Returns the list of identifiers of an Series",
+        "operationId": "getIdentifiersOfSeriesByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Series",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of identifiers with BBID of an Series entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Identifiers"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Series not found"
+          }
+        }
+      }
+    },
+    "/series/{bbid}/relationships": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of relationships of an Series by BBID",
+        "description": "Returns the list of relationships of an Series",
+        "operationId": "getRelationshipsOfSeriesByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Series",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of relationships with BBID of an Series entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relationships"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Series not found"
+          }
+        }
+      }
+    },
+    "/series": {
+      "get": {
+        "tags": [
+          "Browse Requests"
+        ],
+        "summary": "Gets a list of Series related to another Entity",
+        "description": "BBID of an Author or an Edition or an EditionGroup or a Publisher or a Work is passed as query parameter and it's Series are fetched",
+        "operationId": "getRelatedSeriesByBbid",
+        "parameters": [
+          {
+            "name": "author",
+            "in": "query",
+            "description": "BBID of the corresponding Author",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "work",
+            "in": "query",
+            "description": "BBID of the corresponding Work",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "edition",
+            "in": "query",
+            "description": "BBID of the corresponding Edition",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "edition-group",
+            "in": "query",
+            "description": "BBID of the corresponding Edition Group",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "publisher",
+            "in": "query",
+            "description": "BBID of the corresponding Publisher",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "orderingType",
+            "in": "query",
+            "description": "filter by Series Ordering Type",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "Automatic",
+                "Manual"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of Series related to another Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BrowsedSeries"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID passed in the query params OR Multiple browsed entities passed in parameters"
+          },
+          "404": {
+            "description": "author/work/edition/edition-group/publisher (other entity) not found"
+          }
+        }
+      }
+    },
+    "/work/{bbid}": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Lookup Work by BBID",
+        "description": "Returns the basic details of the Work",
+        "operationId": "getWorkByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Work",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Basic information of the Work entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WorkDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Work not found"
+          }
+        }
+      }
+    },
+    "/work/{bbid}/aliases": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of aliases of a Work by BBID",
+        "description": "Returns the list of aliases of a Work",
+        "operationId": "getAliasesOfWorkByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Work",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of aliases with BBID of a Work entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Aliases"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Work not found"
+          }
+        }
+      }
+    },
+    "/work/{bbid}/identifiers": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of identifiers of the Work by BBID",
+        "description": "Returns the list of identifiers of the Work",
+        "operationId": "getIdentifiersOfWorkByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Work",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of identifiers with BBID of the Work entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Identifiers"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Work not found"
+          }
+        }
+      }
+    },
+    "/work/{bbid}/relationships": {
+      "get": {
+        "tags": [
+          "Lookup Requests"
+        ],
+        "summary": "Get list of relationships of the Work by BBID",
+        "description": "Returns the list of relationships of the Work",
+        "operationId": "getRelationshipsOfWorkByBbid",
+        "parameters": [
+          {
+            "name": "bbid",
+            "in": "path",
+            "description": "BBID of the Work",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of relationships with BBID of the Work entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relationships"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID"
+          },
+          "404": {
+            "description": "Work not found"
+          }
+        }
+      }
+    },
+    "/work": {
+      "get": {
+        "tags": [
+          "Browse Requests"
+        ],
+        "summary": "Gets a list of Works related to another Entity",
+        "description": "BBID of an Author, or an Edition, or a Work, or a Publisher, or a Series is passed as query parameter and their related Works are fetched",
+        "operationId": "getRelatedWorkByBbid",
+        "parameters": [
+          {
+            "name": "author",
+            "in": "query",
+            "description": "BBID of the corresponding Author",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "edition",
+            "in": "query",
+            "description": "BBID of the corresponding Edition",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "publisher",
+            "in": "query",
+            "description": "BBID of the corresponding Publisher",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "series",
+            "in": "query",
+            "description": "BBID of the corresponding Series",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "work",
+            "in": "query",
+            "description": "BBID of the corresponding Work",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "description": "filter by Work type",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "novel",
+                "short story",
+                "epic",
+                "poem",
+                "play",
+                "article",
+                "scientific paper",
+                "non-fiction",
+                "anthology",
+                "serial",
+                "introduction",
+                "novella"
+              ]
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "description": "filter by Work language (ISO 639-3 three letter code)",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of Works which are related to another Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BrowsedAuthors"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid BBID passed in the query params OR Multiple browsed entities passed in parameters"
+          },
+          "404": {
+            "description": "author/edition/series/work/publisher (other entity) not found"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AuthorDetail": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1"
+          },
+          "beginArea": {
+            "type": "string",
+            "example": "United States"
+          },
+          "beginDate": {
+            "type": "string",
+            "example": "1907-07-07"
+          },
+          "defaultAlias": {
+            "$ref": "#/components/schemas/Alias"
+          },
+          "disambiguation": {
+            "type": "string",
+            "example": "Robert A. Heinlein"
+          },
+          "endArea": {
+            "type": "string",
+            "example": "United States"
+          },
+          "endDate": {
+            "type": "string",
+            "example": "1988-05-08"
+          },
+          "ended": {
+            "type": "boolean",
+            "example": true
+          },
+          "gender": {
+            "type": "string",
+            "example": "Male"
+          },
+          "type": {
+            "type": "string",
+            "example": "Person"
+          }
+        }
+      },
+      "BrowsedAuthors": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "f94d74ce-c748-4130-8d59-38b290af8af3"
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "entity": {
+                  "$ref": "#/components/schemas/AuthorDetail"
+                },
+                "relationships": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "relationshipTypeID": {
+                        "type": "number",
+                        "example": 8
+                      },
+                      "relationshipType": {
+                        "type": "string",
+                        "example": "Author"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "EditionGroupDetail": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "ba446064-90a5-447b-abe5-139be547da2e"
+          },
+          "defaultAlias": {
+            "$ref": "#/components/schemas/Alias"
+          },
+          "disambiguation": {
+            "type": "string",
+            "example": "Harry Porter"
+          },
+          "type": {
+            "type": "string",
+            "example": "Book"
+          }
+        }
+      },
+      "BrowsedEditionGroups": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "4fb5ed30-e222-4204-83a3-5f2409c47e41"
+          },
+          "editionGroups": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "entity": {
+                  "$ref": "#/components/schemas/EditionGroupDetail"
+                },
+                "relationships": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "relationshipTypeID": {
+                        "type": "number",
+                        "example": 3
+                      },
+                      "relationshipType": {
+                        "type": "string",
+                        "example": "Edition"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "EditionDetail": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "96a23368-85a1-4559-b3df-16833893d861"
+          },
+          "defaultAlias": {
+            "$ref": "#/components/schemas/Alias"
+          },
+          "depth": {
+            "type": "integer",
+            "description": "depth in mm",
+            "example": 40
+          },
+          "disambiguation": {
+            "type": "string",
+            "example": "Limited edition boxed set"
+          },
+          "editionFormat": {
+            "type": "string",
+            "example": "eBook"
+          },
+          "height": {
+            "type": "integer",
+            "description": "height in mm",
+            "example": 250
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "description": "Three letter ISO 639-3 language code",
+              "example": "eng"
+            }
+          },
+          "pages": {
+            "type": "integer",
+            "example": 200
+          },
+          "releaseEventDates": {
+            "type": "string",
+            "example": "2011-01-01"
+          },
+          "status": {
+            "type": "string",
+            "example": "Official"
+          },
+          "weight": {
+            "type": "integer",
+            "description": "Weight in grams",
+            "example": 300
+          },
+          "width": {
+            "type": "integer",
+            "description": "width in mm",
+            "example": 80
+          },
+          "authorCredit": {
+            "type": "object",
+            "properties": {
+              "authorCount": {
+                "type": "integer",
+                "example": 1
+              },
+              "id": {
+                "type": "integer",
+                "example": 135
+              },
+              "names": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "authorBBID": {
+                      "type": "string",
+                      "example": "e5c4e68b-bfce-4c77-9ca2-0f0a2d4d09f0"
+                    },
+                    "authorCreditID": {
+                      "type": "integer",
+                      "example": 135
+                    },
+                    "name": {
+                      "type": "string",
+                      "example": "J. K. Rowling"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "publishers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "bbid": {
+                  "type": "string",
+                  "example": "d30d7df9-eb6f-4bd5-a69f-a9a3362a6f4a"
+                },
+                "name": {
+                  "type": "string",
+                  "example": "Bloomsbury"
+                },
+                "sortName": {
+                  "type": "string",
+                  "example": "Bloomsbury"
+                }
+              }
+            }
+          }
+        }
+      },
+      "PublisherDetail": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "e418874e-5684-4fe9-9d2d-1b7e5d43fd59"
+          },
+          "area": {
+            "type": "string",
+            "example": "India"
+          },
+          "beginDate": {
+            "type": "string",
+            "example": "1943"
+          },
+          "defaultAlias": {
+            "$ref": "#/components/schemas/Alias"
+          },
+          "disambiguation": {
+            "type": "string",
+            "example": "Bharati Bhawan"
+          },
+          "endDate": {
+            "type": "string",
+            "example": null
+          },
+          "ended": {
+            "type": "boolean",
+            "example": false
+          },
+          "type": {
+            "type": "string",
+            "example": "Publisher"
+          }
+        }
+      },
+      "BrowsedPublishers": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "f94d74ce-c748-4130-8d59-38b290af8af3"
+          },
+          "publishers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "entity": {
+                  "$ref": "#/components/schemas/PublisherDetail"
+                },
+                "relationships": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "relationshipTypeID": {
+                        "type": "number",
+                        "example": 4
+                      },
+                      "relationshipType": {
+                        "type": "string",
+                        "example": "Publisher"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "SeriesDetail": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1"
+          },
+          "seriesOrderingType": {
+            "type": "string",
+            "example": "Automatic"
+          },
+          "seriesType": {
+            "type": "string",
+            "example": "Work"
+          },
+          "defaultAlias": {
+            "$ref": "#/components/schemas/Alias"
+          },
+          "disambiguation": {
+            "type": "string",
+            "example": "series of three epic fantasy"
+          }
+        }
+      },
+      "BrowsedSeries": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "f94d74ce-c748-4130-8d59-38b290af8af3"
+          },
+          "series": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "entity": {
+                  "$ref": "#/components/schemas/SeriesDetail"
+                },
+                "relationships": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "relationshipTypeID": {
+                        "type": "number",
+                        "example": 71
+                      },
+                      "relationshipType": {
+                        "type": "string",
+                        "example": "Work Series"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "WorkDetail": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "ba446064-90a5-447b-abe5-139be547da2e"
+          },
+          "defaultAlias": {
+            "$ref": "#/components/schemas/Alias"
+          },
+          "disambiguation": {
+            "type": "string",
+            "example": "First work in the series"
+          },
+          "entityType": {
+            "type": "string",
+            "example": "Work"
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "description": "Three letter ISO 639-3 language code",
+              "example": "eng"
+            }
+          },
+          "workType": {
+            "type": "string",
+            "example": "Novel"
+          }
+        }
+      },
+      "BrowsedWorks": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "f94d74ce-c748-4130-8d59-38b290af8af3"
+          },
+          "works": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "entity": {
+                  "$ref": "#/components/schemas/WorkDetail"
+                },
+                "relationships": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "relationshipTypeID": {
+                        "type": "number",
+                        "example": 8
+                      },
+                      "relationshipType": {
+                        "type": "string",
+                        "example": "Author"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "Alias": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "example": "John Doe"
+          },
+          "sortName": {
+            "type": "string",
+            "example": "Doe, John"
+          },
+          "language": {
+            "type": "string",
+            "example": "eng",
+            "description": "Three letter ISO 639-3 language code"
+          },
+          "primary": {
+            "type": "boolean",
+            "example": true
+          }
+        }
+      },
+      "Aliases": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1"
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Alias"
+            }
+          }
+        }
+      },
+      "Identifiers": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1"
+          },
+          "identifiers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "Wikidata ID"
+                },
+                "value": {
+                  "type": "string",
+                  "example": "Q123078"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Relationships": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1"
+          },
+          "relationships": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "direction": {
+                  "type": "string",
+                  "example": "forward"
+                },
+                "id": {
+                  "type": "number",
+                  "example": 804
+                },
+                "linkPhrase": {
+                  "type": "string",
+                  "example": "wrote"
+                },
+                "relationshipTypeId": {
+                  "type": "number",
+                  "example": 8
+                },
+                "relationshipTypeName": {
+                  "type": "string",
+                  "example": "Author"
+                },
+                "targetBbid": {
+                  "type": "string",
+                  "format": "uuid",
+                  "example": "4682cf09-66fb-4542-b457-b889117e0279"
+                },
+                "targetEntityType": {
+                  "type": "string",
+                  "example": "work"
+                }
+              }
+            }
+          }
+        }
+      },
+      "SearchEntity": {
+        "type": "object",
+        "properties": {
+          "bbid": {
+            "type": "string",
+            "format": "uuid",
+            "example": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1"
+          },
+          "entityType": {
+            "type": "string",
+            "example": "author"
+          },
+          "defaultAlias": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "example": "Robert A. Heinlein"
+              },
+              "sortName": {
+                "type": "string",
+                "example": "Heinlein, Robert A."
+              },
+              "language": {
+                "type": "string",
+                "example": "eng",
+                "description": "Three letter ISO 639-3 language code"
+              },
+              "primary": {
+                "type": "boolean",
+                "example": true
+              }
+            }
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "example": [
+              "J.K. Rowling",
+              "Mary GrandPr\u00e9"
+            ]
+          }
+        }
+      },
+      "SearchResultModel": {
+        "type": "object",
+        "properties": {
+          "searchCount": {
+            "type": "number",
+            "example": 1
+          },
+          "searchResult": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SearchEntity"
+            }
+          }
+        }
+      }
+    }
+  },
+  "tags": []
+}

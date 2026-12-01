@@ -1,0 +1,12 @@
+{
+  "dump_age": 100,
+  "incoming_listen_count": 0,
+  "stats": [
+    {
+      "age": 1,
+      "name": "artists_week"
+    }
+  ],
+  "stats_age": 1,
+  "time": 1700000000
+}

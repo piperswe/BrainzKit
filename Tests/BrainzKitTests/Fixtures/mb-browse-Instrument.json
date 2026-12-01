@@ -1,0 +1,11 @@
+{
+  "instrument-count": 1,
+  "instrument-offset": 0,
+  "instruments": [
+    {
+      "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "name": "Example",
+      "title": "Example"
+    }
+  ]
+}

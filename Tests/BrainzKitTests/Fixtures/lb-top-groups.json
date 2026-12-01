@@ -1,0 +1,36 @@
+[
+  {
+    "recording": {
+      "mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "name": "Example Track",
+      "length": 180000
+    },
+    "artist": {
+      "artist_credit_id": 1,
+      "name": "Example Artist",
+      "artists": [
+        {
+          "artist_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+          "name": "Example Artist",
+          "rels": {
+            "official homepage": "https://example.test"
+          }
+        }
+      ]
+    },
+    "release": {
+      "mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "name": "Example Album",
+      "date": "1991-09",
+      "rels": []
+    },
+    "tag": {
+      "recording": [
+        {
+          "tag": "rock",
+          "count": 2
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "bbid": "f94d74ce-c748-4130-8d59-38b290af8af3",
+  "series": [
+    {
+      "entity": {
+        "bbid": "2e5f49a8-6a38-4cc7-97c7-8e624e1fc2c1",
+        "seriesOrderingType": "Automatic",
+        "seriesType": "Work",
+        "defaultAlias": {
+          "name": "John Doe",
+          "sortName": "Doe, John",
+          "language": "eng",
+          "primary": true
+        },
+        "disambiguation": "series of three epic fantasy"
+      },
+      "relationships": [
+        {
+          "relationshipTypeID": 71,
+          "relationshipType": "Work Series"
+        }
+      ]
+    }
+  ]
+}

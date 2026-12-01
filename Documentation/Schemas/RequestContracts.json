@@ -1,0 +1,1934 @@
+[
+  {
+    "service": "mb",
+    "path": "area/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Area.self, id: sampleID)",
+    "fixture": "mb-Area",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "artist/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Artist.self, id: sampleID)",
+    "fixture": "mb-Artist",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "event/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Event.self, id: sampleID)",
+    "fixture": "mb-Event",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "genre/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Genre.self, id: sampleID)",
+    "fixture": "mb-Genre",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "instrument/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Instrument.self, id: sampleID)",
+    "fixture": "mb-Instrument",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "label/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Label.self, id: sampleID)",
+    "fixture": "mb-Label",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "place/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Place.self, id: sampleID)",
+    "fixture": "mb-Place",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "recording/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Recording.self, id: sampleID)",
+    "fixture": "mb-Recording",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "release/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Release.self, id: sampleID)",
+    "fixture": "mb-Release",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "release-group/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.ReleaseGroup.self, id: sampleID)",
+    "fixture": "mb-ReleaseGroup",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "series/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Series.self, id: sampleID)",
+    "fixture": "mb-Series",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "work/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Work.self, id: sampleID)",
+    "fixture": "mb-Work",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "url/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.URLResource.self, id: sampleID)",
+    "fixture": "mb-URLResource",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "collection/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.mb.lookup(MusicBrainz.Collection.self, id: sampleID)",
+    "fixture": "mb-Collection",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "area",
+    "call": "c.mb.search(MusicBrainz.Area.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Area",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "artist",
+    "call": "c.mb.search(MusicBrainz.Artist.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Artist",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "event",
+    "call": "c.mb.search(MusicBrainz.Event.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Event",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "instrument",
+    "call": "c.mb.search(MusicBrainz.Instrument.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Instrument",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "label",
+    "call": "c.mb.search(MusicBrainz.Label.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Label",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "place",
+    "call": "c.mb.search(MusicBrainz.Place.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Place",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "recording",
+    "call": "c.mb.search(MusicBrainz.Recording.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Recording",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "release",
+    "call": "c.mb.search(MusicBrainz.Release.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Release",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "release-group",
+    "call": "c.mb.search(MusicBrainz.ReleaseGroup.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-ReleaseGroup",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "series",
+    "call": "c.mb.search(MusicBrainz.Series.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Series",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "work",
+    "call": "c.mb.search(MusicBrainz.Work.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Work",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "annotation",
+    "call": "c.mb.search(MusicBrainz.Annotation.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Annotation",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "cdstub",
+    "call": "c.mb.search(MusicBrainz.CDStub.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-CDStub",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "tag",
+    "call": "c.mb.search(MusicBrainz.Tag.self, query: \"Example\", page: PageRequest(limit: 2, offset: 3))",
+    "fixture": "mb-search-Tag",
+    "query": {
+      "query": "Example",
+      "limit": "2",
+      "offset": "3",
+      "dismax": "false",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "area",
+    "call": "c.mb.browse(MusicBrainz.Area.self, by: MusicBrainz.BrowseSource(.collection, id: sampleID))",
+    "fixture": "mb-browse-Area",
+    "query": {
+      "collection": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "artist",
+    "call": "c.mb.browse(MusicBrainz.Artist.self, by: MusicBrainz.BrowseSource(.collection, id: sampleID))",
+    "fixture": "mb-browse-Artist",
+    "query": {
+      "collection": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "event",
+    "call": "c.mb.browse(MusicBrainz.Event.self, by: MusicBrainz.BrowseSource(.collection, id: sampleID))",
+    "fixture": "mb-browse-Event",
+    "query": {
+      "collection": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "genre",
+    "call": "c.mb.browse(MusicBrainz.Genre.self, by: MusicBrainz.BrowseSource(.collection, id: sampleID))",
+    "fixture": "mb-browse-Genre",
+    "query": {
+      "collection": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "instrument",
+    "call": "c.mb.browse(MusicBrainz.Instrument.self, by: MusicBrainz.BrowseSource(.collection, id: sampleID))",
+    "fixture": "mb-browse-Instrument",
+    "query": {
+      "collection": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "label",
+    "call": "c.mb.browse(MusicBrainz.Label.self, by: MusicBrainz.BrowseSource(.collection, id: sampleID))",
+    "fixture": "mb-browse-Label",
+    "query": {
+      "collection": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "place",
+    "call": "c.mb.browse(MusicBrainz.Place.self, by: MusicBrainz.BrowseSource(.collection, id: sampleID))",
+    "fixture": "mb-browse-Place",
+    "query": {
+      "collection": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "recording",
+    "call": "c.mb.browse(MusicBrainz.Recording.self, by: MusicBrainz.BrowseSource(.artist, id: sampleID))",
+    "fixture": "mb-browse-Recording",
+    "query": {
+      "artist": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "release",
+    "call": "c.mb.browse(MusicBrainz.Release.self, by: MusicBrainz.BrowseSource(.artist, id: sampleID))",
+    "fixture": "mb-browse-Release",
+    "query": {
+      "artist": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "release-group",
+    "call": "c.mb.browse(MusicBrainz.ReleaseGroup.self, by: MusicBrainz.BrowseSource(.artist, id: sampleID))",
+    "fixture": "mb-browse-ReleaseGroup",
+    "query": {
+      "artist": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "series",
+    "call": "c.mb.browse(MusicBrainz.Series.self, by: MusicBrainz.BrowseSource(.collection, id: sampleID))",
+    "fixture": "mb-browse-Series",
+    "query": {
+      "collection": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "work",
+    "call": "c.mb.browse(MusicBrainz.Work.self, by: MusicBrainz.BrowseSource(.artist, id: sampleID))",
+    "fixture": "mb-browse-Work",
+    "query": {
+      "artist": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "collection",
+    "call": "c.mb.browse(MusicBrainz.Collection.self, by: MusicBrainz.BrowseSource(.artist, id: sampleID))",
+    "fixture": "mb-browse-Collection",
+    "query": {
+      "artist": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "genre/all",
+    "call": "c.mb.allGenres()",
+    "fixture": "mb-genres",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "discid/disc-id",
+    "call": "c.mb.disc(id: \"disc-id\")",
+    "fixture": "mb-Disc",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "isrc/USABC1234567",
+    "call": "c.mb.recordings(isrc: \"USABC1234567\")",
+    "fixture": "mb-isrc",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "iswc/T-123.456.789-0",
+    "call": "c.mb.works(iswc: \"T-123.456.789-0\")",
+    "fixture": "mb-iswc",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "url",
+    "call": "c.mb.url(resource: \"https://example.test\")",
+    "fixture": "mb-URLResource",
+    "query": {
+      "resource": "https://example.test",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "url",
+    "call": "c.mb.urls(resources: [\"https://a.test\", \"https://b.test\"])",
+    "fixture": "mb-urls",
+    "query": {
+      "resource": [
+        "https://a.test",
+        "https://b.test"
+      ],
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "collection/5b11f4ce-a62d-471e-81fc-a69a8278c7da/releases",
+    "call": "c.mb.collection(id: sampleID, contents: .release)",
+    "fixture": "mb-Collection",
+    "query": {
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "mb",
+    "path": "tag",
+    "call": "c.mb.userTags(entity: .artist, id: sampleID)",
+    "fixture": "mb-user-tags",
+    "query": {
+      "entity": "artist",
+      "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": "Bearer"
+  },
+  {
+    "service": "mb",
+    "path": "rating",
+    "call": "c.mb.userRating(entity: .artist, id: sampleID)",
+    "fixture": "mb-user-rating",
+    "query": {
+      "entity": "artist",
+      "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "fmt": "json"
+    },
+    "method": "GET",
+    "auth": "Bearer"
+  },
+  {
+    "service": "cb",
+    "path": "review/languages",
+    "call": "c.cb.languages()",
+    "fixture": "cb-languages",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "cb",
+    "path": "review/",
+    "call": "c.cb.reviews()",
+    "fixture": "cb-reviews",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "cb",
+    "path": "review/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.cb.review(id: sampleID)",
+    "fixture": "cb-review",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "cb",
+    "path": "reviews/",
+    "call": "c.cb.reviews(ids: [sampleID])",
+    "fixture": "cb-batch",
+    "query": {
+      "review_ids": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "cb",
+    "path": "review/5b11f4ce-a62d-471e-81fc-a69a8278c7da/revisions",
+    "call": "c.cb.revisions(reviewID: sampleID)",
+    "fixture": "cb-revisions",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "cb",
+    "path": "review/5b11f4ce-a62d-471e-81fc-a69a8278c7da/revisions/1",
+    "call": "c.cb.revision(reviewID: sampleID, number: 1)",
+    "fixture": "cb-revision",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "cb",
+    "path": "review/5b11f4ce-a62d-471e-81fc-a69a8278c7da/vote",
+    "call": "c.cb.vote(reviewID: sampleID)",
+    "fixture": "cb-vote",
+    "query": {},
+    "method": "GET",
+    "auth": "Bearer"
+  },
+  {
+    "service": "cb",
+    "path": "user/",
+    "call": "c.cb.users()",
+    "fixture": "cb-users",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "cb",
+    "path": "user/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.cb.user(id: sampleID)",
+    "fixture": "cb-user",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "cb",
+    "path": "user/me",
+    "call": "c.cb.currentUser()",
+    "fixture": "cb-user",
+    "query": {},
+    "method": "GET",
+    "auth": "Bearer"
+  },
+  {
+    "service": "cb",
+    "path": "user/me/reviews",
+    "call": "c.cb.currentUserReviews()",
+    "fixture": "cb-reviews",
+    "query": {},
+    "method": "GET",
+    "auth": "Bearer"
+  },
+  {
+    "service": "cb",
+    "path": "user/me/applications",
+    "call": "c.cb.applications()",
+    "fixture": "cb-applications",
+    "query": {},
+    "method": "GET",
+    "auth": "Bearer"
+  },
+  {
+    "service": "cb",
+    "path": "user/me/tokens",
+    "call": "c.cb.tokens()",
+    "fixture": "cb-tokens",
+    "query": {},
+    "method": "GET",
+    "auth": "Bearer"
+  },
+  {
+    "service": "bb",
+    "path": "author/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.bb.author(id: sampleID)",
+    "fixture": "bb-AuthorDetail",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "author/5b11f4ce-a62d-471e-81fc-a69a8278c7da/aliases",
+    "call": "c.bb.authorAliases(id: sampleID)",
+    "fixture": "bb-Aliases",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "author/5b11f4ce-a62d-471e-81fc-a69a8278c7da/identifiers",
+    "call": "c.bb.authorIdentifiers(id: sampleID)",
+    "fixture": "bb-Identifiers",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "author/5b11f4ce-a62d-471e-81fc-a69a8278c7da/relationships",
+    "call": "c.bb.authorRelationships(id: sampleID)",
+    "fixture": "bb-Relationships",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "author",
+    "call": "c.bb.browseAuthors(.init(author: sampleID))",
+    "fixture": "bb-BrowsedAuthors",
+    "query": {
+      "author": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.bb.edition(id: sampleID)",
+    "fixture": "bb-EditionDetail",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition/5b11f4ce-a62d-471e-81fc-a69a8278c7da/aliases",
+    "call": "c.bb.editionAliases(id: sampleID)",
+    "fixture": "bb-Aliases",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition/5b11f4ce-a62d-471e-81fc-a69a8278c7da/identifiers",
+    "call": "c.bb.editionIdentifiers(id: sampleID)",
+    "fixture": "bb-Identifiers",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition/5b11f4ce-a62d-471e-81fc-a69a8278c7da/relationships",
+    "call": "c.bb.editionRelationships(id: sampleID)",
+    "fixture": "bb-Relationships",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition",
+    "call": "c.bb.browseEditions(.init(author: sampleID))",
+    "fixture": "bb-BrowsedEditions",
+    "query": {
+      "author": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition-group/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.bb.editionGroup(id: sampleID)",
+    "fixture": "bb-EditionGroupDetail",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition-group/5b11f4ce-a62d-471e-81fc-a69a8278c7da/aliases",
+    "call": "c.bb.editionGroupAliases(id: sampleID)",
+    "fixture": "bb-Aliases",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition-group/5b11f4ce-a62d-471e-81fc-a69a8278c7da/identifiers",
+    "call": "c.bb.editionGroupIdentifiers(id: sampleID)",
+    "fixture": "bb-Identifiers",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition-group/5b11f4ce-a62d-471e-81fc-a69a8278c7da/relationships",
+    "call": "c.bb.editionGroupRelationships(id: sampleID)",
+    "fixture": "bb-Relationships",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "edition-group",
+    "call": "c.bb.browseEditionGroups(.init(edition: sampleID))",
+    "fixture": "bb-BrowsedEditionGroups",
+    "query": {
+      "edition": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "publisher/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.bb.publisher(id: sampleID)",
+    "fixture": "bb-PublisherDetail",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "publisher/5b11f4ce-a62d-471e-81fc-a69a8278c7da/aliases",
+    "call": "c.bb.publisherAliases(id: sampleID)",
+    "fixture": "bb-Aliases",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "publisher/5b11f4ce-a62d-471e-81fc-a69a8278c7da/identifiers",
+    "call": "c.bb.publisherIdentifiers(id: sampleID)",
+    "fixture": "bb-Identifiers",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "publisher/5b11f4ce-a62d-471e-81fc-a69a8278c7da/relationships",
+    "call": "c.bb.publisherRelationships(id: sampleID)",
+    "fixture": "bb-Relationships",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "publisher",
+    "call": "c.bb.browsePublishers(.init(author: sampleID))",
+    "fixture": "bb-BrowsedPublishers",
+    "query": {
+      "author": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "series/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.bb.series(id: sampleID)",
+    "fixture": "bb-SeriesDetail",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "series/5b11f4ce-a62d-471e-81fc-a69a8278c7da/aliases",
+    "call": "c.bb.seriesAliases(id: sampleID)",
+    "fixture": "bb-Aliases",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "series/5b11f4ce-a62d-471e-81fc-a69a8278c7da/identifiers",
+    "call": "c.bb.seriesIdentifiers(id: sampleID)",
+    "fixture": "bb-Identifiers",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "series/5b11f4ce-a62d-471e-81fc-a69a8278c7da/relationships",
+    "call": "c.bb.seriesRelationships(id: sampleID)",
+    "fixture": "bb-Relationships",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "series",
+    "call": "c.bb.browseSeries(.init(author: sampleID))",
+    "fixture": "bb-BrowsedSeries",
+    "query": {
+      "author": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "work/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.bb.work(id: sampleID)",
+    "fixture": "bb-WorkDetail",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "work/5b11f4ce-a62d-471e-81fc-a69a8278c7da/aliases",
+    "call": "c.bb.workAliases(id: sampleID)",
+    "fixture": "bb-Aliases",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "work/5b11f4ce-a62d-471e-81fc-a69a8278c7da/identifiers",
+    "call": "c.bb.workIdentifiers(id: sampleID)",
+    "fixture": "bb-Identifiers",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "work/5b11f4ce-a62d-471e-81fc-a69a8278c7da/relationships",
+    "call": "c.bb.workRelationships(id: sampleID)",
+    "fixture": "bb-Relationships",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "work",
+    "call": "c.bb.browseWorks(.init(author: sampleID))",
+    "fixture": "bb-BrowsedWorks",
+    "query": {
+      "author": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "bb",
+    "path": "search",
+    "call": "c.bb.search(query: \"Example\", type: .author, size: 10, offset: 2)",
+    "fixture": "bb-SearchResultModel",
+    "query": {
+      "q": "Example",
+      "type": "author",
+      "size": "10",
+      "from": "2"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/search/users/",
+    "call": "c.lb.searchUsers(\"listener\")",
+    "fixture": "lb-users",
+    "query": {
+      "search_term": "listener"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/listens",
+    "call": "c.lb.listens(user: \"listener\")",
+    "fixture": "lb-listens",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/listen-count",
+    "call": "c.lb.listenCount(user: \"listener\")",
+    "fixture": "lb-count",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/playing-now",
+    "call": "c.lb.playingNow(user: \"listener\")",
+    "fixture": "lb-playing",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/similar-users",
+    "call": "c.lb.similarUsers(user: \"listener\")",
+    "fixture": "lb-similar",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/services",
+    "call": "c.lb.services(user: \"listener\")",
+    "fixture": "lb-services",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/similar-to/other",
+    "call": "c.lb.similarity(user: \"listener\", to: \"other\")",
+    "fixture": "lb-similarity",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/validate-token",
+    "call": "c.lb.validateToken()",
+    "fixture": "lb-token",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/latest-import",
+    "call": "c.lb.latestImport(user: \"listener\")",
+    "fixture": "lb-import",
+    "query": {
+      "user_name": "listener"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/export/list",
+    "call": "c.lb.exports()",
+    "fixture": "lb-exports",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/export/3",
+    "call": "c.lb.export(id: 3)",
+    "fixture": "lb-export",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/playlists",
+    "call": "c.lb.playlists(user: \"listener\", kind: .owned)",
+    "fixture": "lb-playlists",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/playlists/createdfor",
+    "call": "c.lb.playlists(user: \"listener\", kind: .createdFor)",
+    "fixture": "lb-playlists",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/playlists/collaborator",
+    "call": "c.lb.playlists(user: \"listener\", kind: .collaborator)",
+    "fixture": "lb-playlists",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/playlists/recommendations",
+    "call": "c.lb.playlists(user: \"listener\", kind: .recommendations)",
+    "fixture": "lb-playlists",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/playlist/search",
+    "call": "c.lb.searchPlaylists(query: \"Example\")",
+    "fixture": "lb-playlists",
+    "query": {
+      "query": "Example"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/playlists/search",
+    "call": "c.lb.searchPlaylists(query: \"Example\", user: \"listener\", includeGlobal: true)",
+    "fixture": "lb-playlists",
+    "query": {
+      "query": "Example",
+      "include_global": "true"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/playlist/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.lb.playlist(id: sampleID)",
+    "fixture": "lb-playlist",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/playlist/import/spotify",
+    "call": "c.lb.externalPlaylists(service: .spotify)",
+    "fixture": "lb-external-playlists",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/playlist/spotify/external/tracks",
+    "call": "c.lb.externalPlaylistTracks(service: .spotify, playlistID: \"external\")",
+    "fixture": "lb-playlist",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/playlist/import/apple_music",
+    "call": "c.lb.externalPlaylists(service: .appleMusic)",
+    "fixture": "lb-external-playlists",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/playlist/apple_music/external/tracks",
+    "call": "c.lb.externalPlaylistTracks(service: .appleMusic, playlistID: \"external\")",
+    "fixture": "lb-playlist",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/playlist/import/soundcloud",
+    "call": "c.lb.externalPlaylists(service: .soundcloud)",
+    "fixture": "lb-external-playlists",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/playlist/soundcloud/external/tracks",
+    "call": "c.lb.externalPlaylistTracks(service: .soundcloud, playlistID: \"external\")",
+    "fixture": "lb-playlist",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "player/",
+    "call": "c.lb.player(recordingIDs: [sampleID], name: \"Example\")",
+    "fixture": "lb-playlist",
+    "query": {
+      "recording_mbids": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "name": "Example"
+    },
+    "method": "POST",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "player/release/5b11f4ce-a62d-471e-81fc-a69a8278c7da/",
+    "call": "c.lb.player(releaseID: sampleID)",
+    "fixture": "lb-playlist",
+    "query": {},
+    "method": "POST",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/feedback/user/listener/get-feedback",
+    "call": "c.lb.userFeedback(user: \"listener\")",
+    "fixture": "lb-feedback",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/feedback/recording/5b11f4ce-a62d-471e-81fc-a69a8278c7da/get-feedback-mbid",
+    "call": "c.lb.recordingFeedback(recordingID: sampleID)",
+    "fixture": "lb-feedback",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/feedback/recording/5b11f4ce-a62d-471e-81fc-a69a8278c7da/get-feedback",
+    "call": "c.lb.recordingFeedback(recordingID: sampleID, isMSID: true)",
+    "fixture": "lb-feedback",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/feedback/user/listener/get-feedback-for-recordings",
+    "call": "c.lb.feedback(user: \"listener\", recordingIDs: [sampleID], usePOST: true)",
+    "fixture": "lb-feedback",
+    "query": {},
+    "method": "POST",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/feedback/user/listener/get-feedback-for-recordings",
+    "call": "c.lb.feedback(user: \"listener\", recordingIDs: [sampleID], usePOST: false)",
+    "fixture": "lb-feedback",
+    "query": {
+      "recording_mbids": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/pin/1",
+    "call": "c.lb.pin(id: 1)",
+    "fixture": "lb-pin",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/listener/pins",
+    "call": "c.lb.pins(user: \"listener\")",
+    "fixture": "lb-pins",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/listener/pins/following",
+    "call": "c.lb.followingPins(user: \"listener\")",
+    "fixture": "lb-pins",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/listener/pins/current",
+    "call": "c.lb.currentPin(user: \"listener\")",
+    "fixture": "lb-pin",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/metadata/recording/",
+    "call": "c.lb.recordingMetadata(ids: [sampleID], includes: [.artist], usePOST: false)",
+    "fixture": "lb-metadata",
+    "query": {
+      "recording_mbids": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "inc": "artist"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/metadata/recording/",
+    "call": "c.lb.recordingMetadata(ids: [sampleID], includes: [.artist], usePOST: true)",
+    "fixture": "lb-metadata",
+    "query": {},
+    "method": "POST",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/metadata/release_group/",
+    "call": "c.lb.releaseGroupMetadata(ids: [sampleID])",
+    "fixture": "lb-metadata",
+    "query": {
+      "release_group_mbids": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "inc": ""
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/metadata/artist/",
+    "call": "c.lb.artistMetadata(ids: [sampleID])",
+    "fixture": "lb-artists",
+    "query": {
+      "artist_mbids": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "inc": ""
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/metadata/lookup/",
+    "call": "c.lb.lookupRecording(.init(artistName: \"Example\", recordingName: \"Track\"))",
+    "fixture": "lb-lookup",
+    "query": {
+      "artist_name": "Example",
+      "recording_name": "Track",
+      "metadata": "false",
+      "inc": ""
+    },
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/metadata/lookup/",
+    "call": "c.lb.lookupRecordings([.init(artistName: \"Example\", recordingName: \"Track\")])",
+    "fixture": "lb-lookups",
+    "query": {},
+    "method": "POST",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/metadata/get_manual_mapping/",
+    "call": "c.lb.manualMapping(recordingMSID: sampleID)",
+    "fixture": "lb-mapping",
+    "query": {
+      "recording_msid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/popularity/recording",
+    "call": "c.lb.popularity(.recording, ids: [sampleID])",
+    "fixture": "lb-popularity",
+    "query": {},
+    "method": "POST",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/popularity/artist",
+    "call": "c.lb.popularity(.artist, ids: [sampleID])",
+    "fixture": "lb-popularity",
+    "query": {},
+    "method": "POST",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/popularity/release",
+    "call": "c.lb.popularity(.release, ids: [sampleID])",
+    "fixture": "lb-popularity",
+    "query": {},
+    "method": "POST",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/popularity/release-group",
+    "call": "c.lb.popularity(.releaseGroup, ids: [sampleID])",
+    "fixture": "lb-popularity",
+    "query": {},
+    "method": "POST",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/popularity/top-recordings-for-artist/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.lb.topRecordings(artistID: sampleID)",
+    "fixture": "lb-top-recordings",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/popularity/top-release-groups-for-artist/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.lb.topReleaseGroups(artistID: sampleID)",
+    "fixture": "lb-top-groups",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/artists",
+    "call": "c.lb.statistics(.artists, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/sitewide/artists",
+    "call": "c.lb.statistics(.artists)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/releases",
+    "call": "c.lb.statistics(.releases, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/sitewide/releases",
+    "call": "c.lb.statistics(.releases)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/release-groups",
+    "call": "c.lb.statistics(.releaseGroups, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/sitewide/release-groups",
+    "call": "c.lb.statistics(.releaseGroups)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/recordings",
+    "call": "c.lb.statistics(.recordings, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/sitewide/recordings",
+    "call": "c.lb.statistics(.recordings)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/listening-activity",
+    "call": "c.lb.statistics(.listeningActivity, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/sitewide/listening-activity",
+    "call": "c.lb.statistics(.listeningActivity)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/artist-activity",
+    "call": "c.lb.statistics(.artistActivity, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/sitewide/artist-activity",
+    "call": "c.lb.statistics(.artistActivity)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/era-activity",
+    "call": "c.lb.statistics(.eraActivity, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/sitewide/era-activity",
+    "call": "c.lb.statistics(.eraActivity)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/artist-evolution-activity",
+    "call": "c.lb.statistics(.artistEvolution, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/sitewide/artist-evolution-activity",
+    "call": "c.lb.statistics(.artistEvolution)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/daily-activity",
+    "call": "c.lb.statistics(.dailyActivity, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/artist-map",
+    "call": "c.lb.statistics(.artistMap, user: \"listener\")",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/sitewide/artist-map",
+    "call": "c.lb.statistics(.artistMap)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/genre-activity",
+    "call": "c.lb.genreActivity(user: \"listener\")",
+    "fixture": "lb-genre",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/artist/5b11f4ce-a62d-471e-81fc-a69a8278c7da/listeners",
+    "call": "c.lb.listeners(.artist, id: sampleID)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/release-group/5b11f4ce-a62d-471e-81fc-a69a8278c7da/listeners",
+    "call": "c.lb.listeners(.releaseGroup, id: sampleID)",
+    "fixture": "lb-statistics",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/year-in-music",
+    "call": "c.lb.yearInMusic(user: \"listener\")",
+    "fixture": "lb-year",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/year-in-music/2025",
+    "call": "c.lb.yearInMusic(user: \"listener\", year: 2025)",
+    "fixture": "lb-year",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/stats/user/listener/year-in-music/legacy/2021",
+    "call": "c.lb.yearInMusic(user: \"listener\", year: 2021, legacy: true)",
+    "fixture": "lb-year",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/cf/recommendation/user/listener/recording",
+    "call": "c.lb.recommendations(user: \"listener\")",
+    "fixture": "lb-recommendations",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/recommendation/feedback/user/listener",
+    "call": "c.lb.recommendationFeedback(user: \"listener\")",
+    "fixture": "lb-rec-feedback",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/recommendation/feedback/user/listener/recordings",
+    "call": "c.lb.recommendationFeedback(user: \"listener\", recordingIDs: [sampleID])",
+    "fixture": "lb-rec-feedback",
+    "query": {
+      "mbids": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/followers",
+    "call": "c.lb.followers(user: \"listener\")",
+    "fixture": "lb-followers",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/following",
+    "call": "c.lb.following(user: \"listener\")",
+    "fixture": "lb-following",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/feed/events",
+    "call": "c.lb.feed(user: \"listener\", kind: .events)",
+    "fixture": "lb-feed",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/feed/events/listens/following",
+    "call": "c.lb.feed(user: \"listener\", kind: .followingListens)",
+    "fixture": "lb-feed",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/feed/events/listens/similar",
+    "call": "c.lb.feed(user: \"listener\", kind: .similarListens)",
+    "fixture": "lb-feed",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/feed/events/1",
+    "call": "c.lb.feedEvent(user: \"listener\", id: 1)",
+    "fixture": "lb-feed",
+    "query": {},
+    "method": "GET",
+    "auth": "Token"
+  },
+  {
+    "service": "lb",
+    "path": "1/lb-radio/tags",
+    "call": "c.lb.radio(tags: [\"rock\", \"pop\"])",
+    "fixture": "lb-radio-tags",
+    "query": {
+      "tag": [
+        "rock",
+        "pop"
+      ],
+      "operator": "OR"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/lb-radio/artist/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "call": "c.lb.radio(artistID: sampleID)",
+    "fixture": "lb-radio-artist",
+    "query": {
+      "mode": "easy"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/explore/lb-radio",
+    "call": "c.lb.radio(prompt: \"tag:rock\")",
+    "fixture": "lb-radio-prompt",
+    "query": {
+      "prompt": "tag:rock",
+      "mode": "easy"
+    },
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/user/listener/fresh_releases",
+    "call": "c.lb.freshReleases(user: \"listener\")",
+    "fixture": "lb-fresh",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/explore/fresh-releases/",
+    "call": "c.lb.freshReleases()",
+    "fixture": "lb-fresh",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/explore/color/aabbcc",
+    "call": "c.lb.releases(color: \"aabbcc\")",
+    "fixture": "lb-color",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/donors/recent",
+    "call": "c.lb.donors(order: .recent)",
+    "fixture": "lb-donors",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/donors/biggest",
+    "call": "c.lb.donors(order: .biggest)",
+    "fixture": "lb-donors",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/donors/all-flairs",
+    "call": "c.lb.flairs()",
+    "fixture": "lb-flairs",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/status/get-dump-info",
+    "call": "c.lb.dumpInfo()",
+    "fixture": "lb-dump",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/status/service-status",
+    "call": "c.lb.serviceStatus()",
+    "fixture": "lb-status",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  },
+  {
+    "service": "lb",
+    "path": "1/status/playlist-status",
+    "call": "c.lb.playlistStatus()",
+    "fixture": "lb-playlist-status",
+    "query": {},
+    "method": "GET",
+    "auth": null
+  }
+]

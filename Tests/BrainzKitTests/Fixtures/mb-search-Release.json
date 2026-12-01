@@ -1,0 +1,45 @@
+{
+  "count": 1,
+  "offset": 0,
+  "releases": [
+    {
+      "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "name": "Example",
+      "title": "Example",
+      "release-group": {
+        "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+        "title": "Album"
+      },
+      "artist-credit": [
+        {
+          "name": "Example",
+          "joinphrase": " & ",
+          "artist": {
+            "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+            "name": "Example"
+          }
+        }
+      ],
+      "media": [
+        {
+          "position": 1,
+          "format": "CD",
+          "track-count": 1,
+          "tracks": [
+            {
+              "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+              "number": "1",
+              "position": 1,
+              "title": "Track",
+              "recording": {
+                "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+                "title": "Track",
+                "length": 180000
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

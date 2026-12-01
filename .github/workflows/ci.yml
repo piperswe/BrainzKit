@@ -1,0 +1,58 @@
+name: Swift
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    container: swift:6.0
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift build -c release
+      - run: swift test
+  macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift --version
+      - run: swift build -c release
+      - run: swift test
+      - name: Check generated sources and coverage
+        run: |
+          python3 Scripts/generate_models.py
+          python3 Scripts/generate_bookbrainz.py
+          python3 Scripts/update_coverage.py
+          git diff --exit-code
+  apple:
+    name: ${{ matrix.platform }}
+    runs-on: macos-15
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: iOS
+            sdk: iphoneos
+            triple: arm64-apple-ios16.0
+          - platform: tvOS
+            sdk: appletvos
+            triple: arm64-apple-tvos16.0
+          - platform: watchOS
+            sdk: watchos
+            triple: arm64_32-apple-watchos9.0
+          - platform: visionOS
+            sdk: xros
+            triple: arm64-apple-xros1.0
+    env:
+      APPLE_PLATFORM: ${{ matrix.platform }}
+      APPLE_SDK: ${{ matrix.sdk }}
+      SWIFT_TRIPLE: ${{ matrix.triple }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build at minimum deployment target
+        run: bash Scripts/check_apple_platforms.sh "$APPLE_SDK" "$SWIFT_TRIPLE"
+      - name: Test on simulator
+        run: bash Scripts/test_apple_simulator.sh "$APPLE_PLATFORM"

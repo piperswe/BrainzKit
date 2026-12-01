@@ -1,0 +1,28 @@
+{
+  "bbid": "f94d74ce-c748-4130-8d59-38b290af8af3",
+  "works": [
+    {
+      "entity": {
+        "bbid": "ba446064-90a5-447b-abe5-139be547da2e",
+        "defaultAlias": {
+          "name": "John Doe",
+          "sortName": "Doe, John",
+          "language": "eng",
+          "primary": true
+        },
+        "disambiguation": "First work in the series",
+        "entityType": "Work",
+        "languages": [
+          "eng"
+        ],
+        "workType": "Novel"
+      },
+      "relationships": [
+        {
+          "relationshipTypeID": 8,
+          "relationshipType": "Author"
+        }
+      ]
+    }
+  ]
+}

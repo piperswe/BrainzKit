@@ -1,0 +1,24 @@
+{
+  "bbid": "4fb5ed30-e222-4204-83a3-5f2409c47e41",
+  "editionGroups": [
+    {
+      "entity": {
+        "bbid": "ba446064-90a5-447b-abe5-139be547da2e",
+        "defaultAlias": {
+          "name": "John Doe",
+          "sortName": "Doe, John",
+          "language": "eng",
+          "primary": true
+        },
+        "disambiguation": "Harry Porter",
+        "type": "Book"
+      },
+      "relationships": [
+        {
+          "relationshipTypeID": 3,
+          "relationshipType": "Edition"
+        }
+      ]
+    }
+  ]
+}

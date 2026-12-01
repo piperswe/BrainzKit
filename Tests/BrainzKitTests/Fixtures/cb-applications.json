@@ -1,0 +1,9 @@
+{
+  "applications": [
+    {
+      "client_id": "test",
+      "name": "Example",
+      "client_secret": "synthetic-secret"
+    }
+  ]
+}

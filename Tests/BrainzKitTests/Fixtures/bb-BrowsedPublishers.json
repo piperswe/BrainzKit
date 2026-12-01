@@ -1,0 +1,28 @@
+{
+  "bbid": "f94d74ce-c748-4130-8d59-38b290af8af3",
+  "publishers": [
+    {
+      "entity": {
+        "bbid": "e418874e-5684-4fe9-9d2d-1b7e5d43fd59",
+        "area": "India",
+        "beginDate": "1943",
+        "defaultAlias": {
+          "name": "John Doe",
+          "sortName": "Doe, John",
+          "language": "eng",
+          "primary": true
+        },
+        "disambiguation": "Bharati Bhawan",
+        "endDate": null,
+        "ended": false,
+        "type": "Publisher"
+      },
+      "relationships": [
+        {
+          "relationshipTypeID": 4,
+          "relationshipType": "Publisher"
+        }
+      ]
+    }
+  ]
+}
