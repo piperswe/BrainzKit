@@ -1,0 +1,22 @@
+LICENSE
+  s_725e4bc848a0bf::t_a6112d337bb4d7 1-111
+README.md
+  s_725e4bc848a0bf::t_a6112d337bb4d7 173-177
+  s_725e4bc848a0bf::t_513fbb4df06294 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4baf69ac2d9c8f0eee7a16d7411973964469852b",
+  "prompts": {},
+  "sessions": {
+    "s_725e4bc848a0bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23367-7f44-7133-9a59-8c1d6b33380d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Piper McCorkle <contact@piperswe.me>"
+    }
+  }
+}
