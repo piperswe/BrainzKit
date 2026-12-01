@@ -1,0 +1,10 @@
+{
+    "go.alternateTools": {
+        "go": "/Users/pmc/.local/share/mise/shims/go",
+        "gopls": "/Users/pmc/.local/share/mise/shims/gopls"
+    },
+    "debug.javascript.defaultRuntimeExecutable": {
+        "pwa-node": "/Users/pmc/.local/share/mise/shims/node"
+    },
+    "oxc.path.node": "/Users/pmc/.local/share/mise/shims/node"
+}

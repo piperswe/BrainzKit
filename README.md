@@ -1,3 +1,5 @@
+slop-o-meter: vibe-coded - this project is completely vibe-coded. it's only public so i can use it through swiftpm; use at your own risk.
+
 # BrainzKit
 
 Swift clients for MusicBrainz, CritiqueBrainz, BookBrainz, and ListenBrainz. Uses Foundation, `async`/`await`, `Codable`, and Swift 6 concurrency, with no external dependencies.
@@ -168,4 +170,8 @@ Opt into anonymous, read-only live smoke tests with your application's contact i
 BRAINZKIT_LIVE_TESTS=1 BRAINZKIT_CONTACT='you@example.com' swift test --filter LiveSmokeTests
 ```
 
-See [endpoint coverage](Documentation/EndpointCoverage.md) for the operation map, source references, schema corrections, and intentional exclusions. No license has been selected for this new repository.
+See [endpoint coverage](Documentation/EndpointCoverage.md) for the operation map, source references, schema corrections, and intentional exclusions.
+
+## License
+
+BrainzKit is dedicated to the public domain under [CC0 1.0 Universal](LICENSE).
