@@ -1,0 +1,20 @@
+.github/workflows/ci.yml
+  s_725e4bc848a0bf::t_6efcae49c42f65 31-32,60-61
+  s_725e4bc848a0bf::t_d164fc6d38a961 62-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "954951727252fa5e1f260e770499b2328f8f30ec",
+  "prompts": {},
+  "sessions": {
+    "s_725e4bc848a0bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23367-7f44-7133-9a59-8c1d6b33380d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Piper McCorkle <contact@piperswe.me>"
+    }
+  }
+}
