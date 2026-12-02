@@ -1,0 +1,21 @@
+Sources/MusicBrainzKit/Models.swift
+  s_2a4709ee1cf375::t_2bca7fcee7e838 475-486
+Tests/BrainzKitTests/ModelTests.swift
+  s_2a4709ee1cf375::t_e9af9e23ebefab 20-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fd4609a0dd393d13f40695974b035ceee3475f17",
+  "prompts": {},
+  "sessions": {
+    "s_2a4709ee1cf375": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234a9-a4b2-76a1-a845-215a6339fbc8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Piper McCorkle <contact@piperswe.me>"
+    }
+  }
+}
