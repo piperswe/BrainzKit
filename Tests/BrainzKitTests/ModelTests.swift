@@ -17,6 +17,32 @@ import Testing
         let relation = try JSONDecoder().decode(MusicBrainz.Relation.self, from: relationship)
         #expect(relation.artist?.name == "Related")
     }
+    @Test func releaseDecodesNumericRecordingPlaceCoordinates() async throws {
+        let data = Data("""
+            {"id":"release","media":[{"tracks":[{"id":"track","recording":{"id":"recording","relations":[
+                {"type":"recorded at","place":{"id":"place","name":"Studio","coordinates":{"latitude":40.7535,"longitude":-73.9708}}}
+            ]}}]}]}
+            """.utf8)
+        let client = try MusicBrainzClient(configuration: configuration(MockTransport([.data(data)])))
+        let release = try await client.release(id: sampleID).value
+        let place = release.media?.first?.tracks?.first?.recording?.relations?.first?.place
+        #expect(place?.name == "Studio")
+        #expect(place?.coordinates == .init(latitude: "40.7535", longitude: "-73.9708"))
+    }
+
+    @Test func coordinatesPreserveStringsAndMissingValues() throws {
+        let decoder = JSONDecoder()
+        let string = try decoder.decode(MusicBrainz.Coordinates.self, from: Data(#"{"latitude":"-33.8600","longitude":null}"#.utf8))
+        #expect(string == .init(latitude: "-33.8600"))
+        let zero = try decoder.decode(MusicBrainz.Coordinates.self, from: Data(#"{"longitude":0}"#.utf8))
+        #expect(zero == .init(longitude: "0"))
+        let encoded = try JSONEncoder().encode(zero)
+        #expect(try decoder.decode([String: String].self, from: encoded) == ["longitude": "0"])
+        #expect(throws: DecodingError.self) {
+            try decoder.decode(MusicBrainz.Coordinates.self, from: Data(#"{"longitude":true}"#.utf8))
+        }
+    }
+
     @Test func missingFieldsAndUnknownValues() throws {
         let artist = try JSONDecoder().decode(MusicBrainz.Artist.self, from: Data("{\"id\":\"\(sampleID)\",\"type\":\"New kind\",\"gender\":null,\"future\":true}".utf8))
         #expect(artist.name == nil); #expect(artist.type == "New kind")

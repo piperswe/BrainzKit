@@ -472,6 +472,18 @@ extension MusicBrainz {
             self.latitude = latitude
             self.longitude = longitude
         }
+        public init(from decoder: any Decoder) throws {
+            let values = try decoder.container(keyedBy: CodingKeys.self)
+            latitude = try Self.coordinate(.latitude, in: values)
+            longitude = try Self.coordinate(.longitude, in: values)
+        }
+
+        private static func coordinate(_ key: CodingKeys, in values: KeyedDecodingContainer<CodingKeys>) throws -> String? {
+            guard values.contains(key), try !values.decodeNil(forKey: key) else { return nil }
+            if let string = try? values.decode(String.self, forKey: key) { return string }
+            return try values.decode(Decimal.self, forKey: key).description
+        }
+
         enum CodingKeys: String, CodingKey {
             case latitude = "latitude"
             case longitude = "longitude"
